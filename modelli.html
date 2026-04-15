@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sicurezza dei Modelli IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Sicurezza IA</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="sistemi.html">Sistemi</a>
+        <a href="modelli.html">Modelli</a>
+        <a href="pratiche.html">Pratiche</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-content">
+        <p class="eyebrow">Modelli IA</p>
+        <h1>Garantire la sicurezza e la robustezza dei modelli di intelligenza artificiale</h1>
+        <p>Scopri come prevenire bias, difendere i modelli dagli attacchi adversariali e mantenere la correttezza delle decisioni predittive.</p>
+        <p>Approfondiremo anche il ruolo del contesto, dei dati di addestramento e degli aggiornamenti continui nel mantenere i risultati affidabili.</p>
+        <p>I modelli IA non sono entità statiche: evolvono con i dati e le interazioni, richiedendo una vigilanza costante per evitare derive o manipolazioni.</p>
+        <p>Questa sezione esplora tecniche avanzate per costruire modelli che resistano a perturbazioni e mantengano equità nel tempo.</p>
+        <p>Attraverso esempi pratici, impareremo a integrare la sicurezza nel ciclo di vita del modello, dalla concezione alla distribuzione.</p>
+        <p>La robustezza dei modelli è fondamentale per applicazioni critiche, dove un errore può avere conseguenze reali e irreversibili.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <h2>Attacchi che mirano ai modelli</h2>
+        <p>Gli attacchi ai modelli IA sono spesso sottili ma molto impattanti: possono ridurre la fiducia negli output e compromettere decisioni critiche.</p>
+        <p>Ad esempio, un adversarial attack può alterare leggermente un'immagine per far classificare erroneamente un oggetto, sfruttando debolezze nell'architettura del modello.</p>
+        <p>Il data poisoning introduce dati malevoli durante l'addestramento, causando comportamenti imprevisti che emergono solo in produzione.</p>
+        <p>L'estrazione di modelli permette a concorrenti di replicare algoritmi proprietari, erodendo il vantaggio competitivo.</p>
+        <p>Questi attacchi evidenziano la necessità di difese proattive che anticipino le vulnerabilità piuttosto che reagire dopo il fatto.</p>
+        <p>La ricerca in questo campo è in evoluzione, con nuove tecniche che richiedono aggiornamenti continui delle strategie di difesa.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Adversarial attack</h3>
+            <p>Input manipolati con leggere perturbazioni possono indurre il modello a compiere errori gravi anche con dati apparentemente normali.</p>
+          </article>
+          <article class="card">
+            <h3>Data poisoning</h3>
+            <p>Modifiche intenzionali ai dati di training possono portare a bias nascosti e comportamenti manipolati.</p>
+          </article>
+          <article class="card">
+            <h3>Model extraction</h3>
+            <p>Accessi ripetuti a un servizio IA possono essere sfruttati per clonare un modello riservato.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <h2>Pratiche per modelli robusti</h2>
+        <div class="process">
+          <div class="step">
+            <span>1</span>
+            <h3>Validazione dei dataset</h3>
+            <p>Monitorare qualità, completezza e rappresentatività dei dati per ridurre la presenza di bias involontari.</p>
+          </div>
+          <div class="step">
+            <span>2</span>
+            <h3>Test adversarial</h3>
+            <p>Simulare attacchi e perturbazioni per valutare la robustezza delle decisioni del modello.</p>
+          </div>
+          <div class="step">
+            <span>3</span>
+            <h3>Interpretabilità</h3>
+            <p>Spiegare le scelte del modello aiuta a individuare errori, bias e comportamenti non desiderati.</p>
+          </div>
+          <div class="step">
+            <span>4</span>
+            <h3>Versioning e rollback</h3>
+            <p>Gestire le versioni consente di ripristinare rapidamente una configurazione affidabile in caso di degrado.</p>
+          </div>
+        </div>
+        <p>Costruire modelli robusti richiede un lavoro continuo sul dataset, sui test e sull'architettura. Non è sufficiente una buona performance di base: il modello deve rimanere affidabile anche in condizioni avverse.</p>
+        <p>Gli sviluppatori devono poter interpretare le cause di ogni errore e governare le modifiche per evitare regressioni.</p>
+        <p>La validazione dei dataset, ad esempio, include controlli statistici per rilevare distribuzioni anomale o rappresentatività insufficiente.</p>
+        <p>I test adversarial simulano scenari di attacco, aiutando a rafforzare il modello contro manipolazioni intenzionali.</p>
+        <p>L'interpretabilità permette di spiegare decisioni complesse, facilitando audit e correzioni.</p>
+        <p>Il versioning assicura tracciabilità e rollback sicuri, essenziali per la manutenzione a lungo termine.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <h2>Approfondimenti</h2>
+        <div class="feature-box">
+          <h3>Documentazione dei modelli</h3>
+          <p>Le schede modello devono descrivere dati, metodi, test e limiti del modello per facilitare audit e revisioni.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Audit di bias</h3>
+          <p>Controlli periodici su equità e impatto consentono di identificare e correggere discriminazioni non intenzionali.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Privacy by design</h3>
+          <p>Pratiche come differential privacy e federated learning proteggono i dati sensibili anche durante il training.</p>
+        </div>
+        <p>Combinare tecniche di privacy, validazione continua e governance aiuta a ridurre il rischio che un modello diventi rapidamente obsoleto o inaffidabile.</p>
+        <p>La documentazione, in particolare, serve come base per revisioni esterne e per trasferire conoscenza tra team.</p>
+        <p>Gli audit di bias richiedono metriche quantitative per misurare l'equità e garantire conformità normativa.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <h2>Domande frequenti</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-toggle" aria-expanded="false">Come si identifica un attacco adversarial?</button>
+            <div class="accordion-content">
+              <p>Usare test specifici e osservare cali di prestazioni su input modificati. Strumenti di robustezza aiutano a classificare la vulnerabilità.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle" aria-expanded="false">Cosa significa differenziare un modello sicuro?</button>
+            <div class="accordion-content">
+              <p>Un modello sicuro è monitorato, versionato, testato contro manipolazioni e accompagnato da documentazione chiara su limiti e dati.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle" aria-expanded="false">Come si dimostra conformità?</button>
+            <div class="accordion-content">
+              <p>Mantenendo evidenze di audit, report di bias, test di robustezza e politiche sul ciclo di vita dei modelli.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Sicurezza IA. Contenuti approfonditi sulla sicurezza dei modelli IA.</p>
+      <p>LAVORO SVOLTO DA CATAPANO ANTONIO 5LSB</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

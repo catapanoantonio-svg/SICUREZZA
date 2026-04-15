@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sicurezza dei Sistemi IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Sicurezza IA</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="sistemi.html">Sistemi</a>
+        <a href="modelli.html">Modelli</a>
+        <a href="pratiche.html">Pratiche</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-content">
+        <p class="eyebrow">Sistemi IA</p>
+        <h1>Proteggere l'infrastruttura e le pipeline dei sistemi di intelligenza artificiale</h1>
+        <p>Analizziamo i punti di attacco, le vulnerabilità dell'infrastruttura e le contromisure per mantenere l'intero ecosistema IA sicuro.</p>
+        <p>Affronteremo anche il ruolo delle procedure operative e del monitoraggio continuo, necessari per trasformare la progettazione sicura in un vantaggio concreto nella gestione quotidiana.</p>
+        <p>In un contesto dove i sistemi IA gestiscono dati sensibili e decisioni critiche, una falla infrastrutturale può avere conseguenze etiche, economiche e sociali profonde.</p>
+        <p>Questa pagina esplora come costruire una base solida, partendo dalla comprensione delle minacce fino all'implementazione di controlli tecnici e organizzativi.</p>
+        <p>La sicurezza infrastrutturale non è solo tecnica: richiede una cultura di vigilanza che coinvolge sviluppatori, amministratori e decisori aziendali.</p>
+        <p>Attraverso esempi reali, impareremo a identificare rischi emergenti e a implementare difese scalabili che resistano all'evoluzione delle minacce.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <h2>Minacce principali ai sistemi IA</h2>
+        <p>Le minacce comprendono non solo attacchi esterni, ma anche errori di configurazione e vulnerabilità interne che possono trasformarsi in brecce significative.</p>
+        <p>Ad esempio, un attacco alla supply chain può compromettere librerie open source, propagando vulnerabilità attraverso molteplici sistemi.</p>
+        <p>Gli accessi non autorizzati spesso derivano da credenziali deboli o da configurazioni permissive, che permettono a malintenzionati di infiltrarsi gradualmente.</p>
+        <p>Gli attacchi alle risorse, come DDoS, sfruttano la dipendenza dei sistemi IA da risorse computazionali abbondanti, causando interruzioni che possono avere costi elevati.</p>
+        <p>Per mitigare questi rischi, è essenziale adottare una strategia di difesa in profondità che combini prevenzione, rilevamento e risposta rapida.</p>
+        <p>La consapevolezza delle minacce permette di progettare sistemi che non solo resistano agli attacchi attuali, ma siano anche preparati per quelli futuri.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Attacchi alla supply chain</h3>
+            <p>Componenti software compromessi, librerie non verificate e aggiornamenti malevoli minacciano l'intera catena dei sistemi.</p>
+          </article>
+          <article class="card">
+            <h3>Accessi non autorizzati</h3>
+            <p>Endpoint aperti o privilegi troppo estesi espongono i sistemi a furti di dati e alterazioni delle pipeline IA.</p>
+          </article>
+          <article class="card">
+            <h3>Attacchi alle risorse</h3>
+            <p>Interruzioni di rete, esaurimento delle risorse di calcolo e DDoS possono sospendere i servizi IA critici.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <h2>Principi di sicurezza infrastrutturale</h2>
+        <div class="process">
+          <div class="step">
+            <span>1</span>
+            <h3>Crittografia end-to-end</h3>
+            <p>Usare TLS per i dati in transito e cifratura robusta per i dati a riposo, con gestione centralizzata delle chiavi.</p>
+          </div>
+          <div class="step">
+            <span>2</span>
+            <h3>Segmentazione delle reti</h3>
+            <p>Separare le zone di sviluppo, test e produzione per limitare gli effetti degli accessi compromessi.</p>
+          </div>
+          <div class="step">
+            <span>3</span>
+            <h3>Gestione delle identità</h3>
+            <p>Implementare autenticazione forte, autorizzazioni a privilegio minimo e rotazione periodica delle credenziali.</p>
+          </div>
+          <div class="step">
+            <span>4</span>
+            <h3>Monitoraggio e logging</h3>
+            <p>Raccogliere metriche, allarmi e tracce di audit per identificare anomalie e rispondere più rapidamente.</p>
+          </div>
+        </div>
+        <p>Questi principi formano la base di una difesa multilivello, dove ogni strato aggiunge profondità e riduce la probabilità di successo di un attacco.</p>
+        <p>La crittografia, ad esempio, protegge la confidenzialità, mentre la segmentazione limita la propagazione laterale.</p>
+        <p>La gestione delle identità assicura che solo utenti autorizzati possano accedere, e il monitoraggio fornisce la visibilità necessaria per interventi tempestivi.</p>
+        <p>Insieme, questi elementi creano un ecosistema sicuro che supporta l'innovazione senza compromettere la fiducia.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <h2>Dettagli operativi</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-toggle" aria-expanded="false">Crittografia e protezione dei dati</button>
+            <div class="accordion-content">
+              <p>Assicurare che i segreti, i modelli e i dataset siano cifrati riduce il rischio di divulgazione in caso di accesso non autorizzato.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle" aria-expanded="false">Isolamento e autorizzazioni</button>
+            <div class="accordion-content">
+              <p>Usare ambienti isolati e ruoli con privilegi minimi per limitare i danni e prevenire l'uso improprio delle pipeline IA.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-toggle" aria-expanded="false">Resilienza operativa e incident response</button>
+            <div class="accordion-content">
+              <p>Preparare un piano di risposta, testare il failover e mantenere procedure chiare per riattivare rapidamente i servizi.</p>
+            </div>
+          </div>
+        </div>
+        <p>Integrare questi dettagli operativi con processi di verifica e formazione crea una difesa che è tanto tecnica quanto organizzativa.</p>
+        <p>La resilienza operativa, in particolare, richiede simulazioni regolari e piani di continuità che coprano scenari estremi.</p>
+        <p>Attraverso l'automazione e il monitoraggio continuo, è possibile ridurre il tempo di risposta agli incidenti e minimizzare l'impatto sui servizi.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <h2>Buone pratiche chiave</h2>
+        <div class="feature-box">
+          <h3>Hardening CI/CD</h3>
+          <p>Proteggere pipeline di build e deployment con controlli di accesso, firma delle build e scansione anti-vulnerabilità.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Controllo delle dipendenze</h3>
+          <p>Monitorare librerie e dipendenze di terze parti, eliminare quelle non necessarie e aggiornare rapidamente i componenti vulnerabili.</p>
+        </div>
+        <div class="feature-box">
+          <h3>Backup e ripristino</h3>
+          <p>Gestire backup affidabili per i modelli, i dati e le configurazioni critiche per garantire continuità del servizio.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Sicurezza IA. Analisi approfondita sulla sicurezza dei sistemi IA.</p>
+      <p>LAVORO SVOLTO DA CATAPANO ANTONIO 5LSB</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
